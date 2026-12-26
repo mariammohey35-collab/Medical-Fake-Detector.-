@@ -1,0 +1,301 @@
+﻿scan_type,file,true_class,prediction,match,area_checked_percent,suspicious_blocks,reason
+CT,160.jpg,Real,No Suspicious Signs Found,Yes,37.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,361.jpg,Real,No Suspicious Signs Found,Yes,50.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,49.jpg,Real,No Suspicious Signs Found,Yes,37.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,469.jpg,Real,No Suspicious Signs Found,Yes,37.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,451.jpg,Real,Cannot Analyze,N/A,18.8,0,Too little of the image could be checked.
+CT,128.jpg,Real,No Suspicious Signs Found,Yes,43.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,216.jpg,Real,No Suspicious Signs Found,Yes,50.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,153.jpg,Real,Cannot Analyze,N/A,6.2,0,Too little of the image could be checked.
+CT,327.jpg,Real,Cannot Analyze,N/A,18.8,0,Too little of the image could be checked.
+CT,45.jpg,Real,No Suspicious Signs Found,Yes,50.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,306.jpg,Real,No Suspicious Signs Found,Yes,43.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,316.jpg,Real,No Suspicious Signs Found,Yes,31.2,0,No suspicious inconsistencies were detected in the checked areas.
+CT,4.jpg,Real,No Suspicious Signs Found,Yes,62.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,274.jpg,Real,No Suspicious Signs Found,Yes,31.2,0,No suspicious inconsistencies were detected in the checked areas.
+CT,462.jpg,Real,No Suspicious Signs Found,Yes,50.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,196.jpg,Real,Cannot Analyze,N/A,6.2,0,Too little of the image could be checked.
+CT,142.jpg,Real,No Suspicious Signs Found,Yes,50.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,323.jpg,Real,Cannot Analyze,N/A,6.2,0,Too little of the image could be checked.
+CT,111.jpg,Real,No Suspicious Signs Found,Yes,25.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,60.jpg,Real,No Suspicious Signs Found,Yes,31.2,0,No suspicious inconsistencies were detected in the checked areas.
+CT,484.jpg,Real,No Suspicious Signs Found,Yes,43.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,279.jpg,Real,Possibly Fake,No,87.5,5,Suspicious inconsistencies were detected.
+CT,299.jpg,Real,No Suspicious Signs Found,Yes,56.2,0,No suspicious inconsistencies were detected in the checked areas.
+CT,38.jpg,Real,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+CT,450.jpg,Real,No Suspicious Signs Found,Yes,37.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,452.jpg,Real,Cannot Analyze,N/A,12.5,0,Too little of the image could be checked.
+CT,10.jpg,Real,No Suspicious Signs Found,Yes,43.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,42.jpg,Real,Cannot Analyze,N/A,12.5,0,Too little of the image could be checked.
+CT,304.jpg,Real,No Suspicious Signs Found,Yes,50.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,221.jpg,Real,No Suspicious Signs Found,Yes,62.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,431.jpg,Real,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+CT,204.jpg,Real,No Suspicious Signs Found,Yes,43.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,371.jpg,Real,No Suspicious Signs Found,Yes,68.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,84.jpg,Real,No Suspicious Signs Found,Yes,31.2,0,No suspicious inconsistencies were detected in the checked areas.
+CT,146.jpg,Real,Possibly Fake,No,50.0,2,Suspicious inconsistencies were detected.
+CT,64.jpg,Real,No Suspicious Signs Found,Yes,68.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,245.jpg,Real,No Suspicious Signs Found,Yes,56.2,0,No suspicious inconsistencies were detected in the checked areas.
+CT,112.jpg,Real,No Suspicious Signs Found,Yes,50.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,109.jpg,Real,Cannot Analyze,N/A,6.2,0,Too little of the image could be checked.
+CT,110.jpg,Real,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+CT,399.jpg,Real,No Suspicious Signs Found,Yes,81.2,0,No suspicious inconsistencies were detected in the checked areas.
+CT,349.jpg,Real,No Suspicious Signs Found,Yes,43.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,102.jpg,Real,No Suspicious Signs Found,Yes,68.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,81.jpg,Real,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+CT,55.jpg,Real,No Suspicious Signs Found,Yes,37.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,275.jpg,Real,No Suspicious Signs Found,Yes,62.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,415.jpg,Real,No Suspicious Signs Found,Yes,25.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,199.jpg,Real,No Suspicious Signs Found,Yes,68.8,0,No suspicious inconsistencies were detected in the checked areas.
+CT,96.jpg,Real,Cannot Analyze,N/A,12.5,0,Too little of the image could be checked.
+CT,294.jpg,Real,No Suspicious Signs Found,Yes,56.2,0,No suspicious inconsistencies were detected in the checked areas.
+CT,433.png,AI-Generated,No Suspicious Signs Found,No,52.5,1,No suspicious inconsistencies were detected in the checked areas.
+CT,111.jpg,AI-Generated,No Suspicious Signs Found,No,54.7,0,No suspicious inconsistencies were detected in the checked areas.
+CT,342.jpg,AI-Generated,Possibly Fake,Yes,58.6,3,Suspicious inconsistencies were detected.
+CT,200.jpg,AI-Generated,Possibly Fake,Yes,51.2,4,Suspicious inconsistencies were detected.
+CT,451.png,AI-Generated,No Suspicious Signs Found,No,65.9,1,No suspicious inconsistencies were detected in the checked areas.
+CT,300.jpg,AI-Generated,Possibly Fake,Yes,54.3,3,Suspicious inconsistencies were detected.
+CT,81.jpg,AI-Generated,No Suspicious Signs Found,No,66.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,327.jpg,AI-Generated,No Suspicious Signs Found,No,64.1,0,No suspicious inconsistencies were detected in the checked areas.
+CT,354.jpg,AI-Generated,Possibly Fake,Yes,55.1,2,Suspicious inconsistencies were detected.
+CT,206.jpg,AI-Generated,Possibly Fake,Yes,58.6,2,Suspicious inconsistencies were detected.
+CT,258.jpg,AI-Generated,Possibly Fake,Yes,73.0,7,Suspicious inconsistencies were detected.
+CT,205.jpg,AI-Generated,Possibly Fake,Yes,58.2,5,Suspicious inconsistencies were detected.
+CT,410.jpg,AI-Generated,Possibly Fake,Yes,64.1,2,Suspicious inconsistencies were detected.
+CT,20.jpg,AI-Generated,Possibly Fake,Yes,50.8,2,Suspicious inconsistencies were detected.
+CT,45.jpg,AI-Generated,No Suspicious Signs Found,No,51.2,1,No suspicious inconsistencies were detected in the checked areas.
+CT,310.jpg,AI-Generated,Possibly Fake,Yes,60.5,6,Suspicious inconsistencies were detected.
+CT,88.jpg,AI-Generated,Possibly Fake,Yes,58.6,7,Suspicious inconsistencies were detected.
+CT,232.jpg,AI-Generated,Possibly Fake,Yes,62.5,12,Suspicious inconsistencies were detected.
+CT,76.jpg,AI-Generated,Possibly Fake,Yes,48.8,3,Suspicious inconsistencies were detected.
+CT,109.jpg,AI-Generated,Possibly Fake,Yes,46.9,6,Suspicious inconsistencies were detected.
+CT,291.jpg,AI-Generated,No Suspicious Signs Found,No,46.1,0,No suspicious inconsistencies were detected in the checked areas.
+CT,485.png,AI-Generated,No Suspicious Signs Found,No,61.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,71.jpg,AI-Generated,Possibly Fake,Yes,43.0,3,Suspicious inconsistencies were detected.
+CT,355.jpg,AI-Generated,Possibly Fake,Yes,57.0,3,Suspicious inconsistencies were detected.
+CT,74.jpg,AI-Generated,Possibly Fake,Yes,52.3,11,Suspicious inconsistencies were detected.
+CT,395.jpg,AI-Generated,No Suspicious Signs Found,No,52.7,1,No suspicious inconsistencies were detected in the checked areas.
+CT,145.jpg,AI-Generated,Possibly Fake,Yes,53.1,6,Suspicious inconsistencies were detected.
+CT,185.jpg,AI-Generated,No Suspicious Signs Found,No,53.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,39.jpg,AI-Generated,Possibly Fake,Yes,54.3,2,Suspicious inconsistencies were detected.
+CT,432.png,AI-Generated,No Suspicious Signs Found,No,61.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,496.png,AI-Generated,No Suspicious Signs Found,No,64.2,0,No suspicious inconsistencies were detected in the checked areas.
+CT,235.jpg,AI-Generated,Possibly Fake,Yes,62.9,9,Suspicious inconsistencies were detected.
+CT,154.jpg,AI-Generated,No Suspicious Signs Found,No,53.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,441.png,AI-Generated,No Suspicious Signs Found,No,43.9,1,No suspicious inconsistencies were detected in the checked areas.
+CT,252.jpg,AI-Generated,Possibly Fake,Yes,69.1,4,Suspicious inconsistencies were detected.
+CT,61.jpg,AI-Generated,Possibly Fake,Yes,47.7,3,Suspicious inconsistencies were detected.
+CT,431.png,AI-Generated,No Suspicious Signs Found,No,77.9,0,No suspicious inconsistencies were detected in the checked areas.
+CT,98.jpg,AI-Generated,Possibly Fake,Yes,57.8,2,Suspicious inconsistencies were detected.
+CT,427.png,AI-Generated,No Suspicious Signs Found,No,64.7,1,No suspicious inconsistencies were detected in the checked areas.
+CT,33.jpg,AI-Generated,Possibly Fake,Yes,44.5,3,Suspicious inconsistencies were detected.
+CT,80.jpg,AI-Generated,No Suspicious Signs Found,No,64.5,0,No suspicious inconsistencies were detected in the checked areas.
+CT,95.jpg,AI-Generated,Possibly Fake,Yes,51.6,8,Suspicious inconsistencies were detected.
+CT,294.jpg,AI-Generated,No Suspicious Signs Found,No,48.4,0,No suspicious inconsistencies were detected in the checked areas.
+CT,332.jpg,AI-Generated,Possibly Fake,Yes,64.1,15,Suspicious inconsistencies were detected.
+CT,481.png,AI-Generated,No Suspicious Signs Found,No,65.0,0,No suspicious inconsistencies were detected in the checked areas.
+CT,69.jpg,AI-Generated,Possibly Fake,Yes,34.8,9,Suspicious inconsistencies were detected.
+CT,408.jpg,AI-Generated,Possibly Fake,Yes,52.7,5,Suspicious inconsistencies were detected.
+CT,187.jpg,AI-Generated,Possibly Fake,Yes,48.8,4,Suspicious inconsistencies were detected.
+CT,239.jpg,AI-Generated,Possibly Fake,Yes,59.0,5,Suspicious inconsistencies were detected.
+CT,23.jpg,AI-Generated,No Suspicious Signs Found,No,52.3,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,37.jpg,Real,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,98.jpg,Real,No Suspicious Signs Found,Yes,40.6,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,55.jpg,Real,Possibly Fake,No,43.0,3,Suspicious inconsistencies were detected.
+MRI,329.jpg,Real,Cannot Analyze,N/A,6.7,1,Too little of the image could be checked.
+MRI,49.jpg,Real,Possibly Fake,No,37.1,4,Suspicious inconsistencies were detected.
+MRI,82.jpg,Real,No Suspicious Signs Found,Yes,25.8,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,331.jpg,Real,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,280.jpg,Real,Possibly Fake,No,28.9,5,Suspicious inconsistencies were detected.
+MRI,370.jpg,Real,Possibly Fake,No,32.4,4,Suspicious inconsistencies were detected.
+MRI,492.jpg,Real,Cannot Analyze,N/A,18.8,0,Too little of the image could be checked.
+MRI,114.jpg,Real,No Suspicious Signs Found,Yes,37.5,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,32.jpg,Real,No Suspicious Signs Found,Yes,37.9,0,No suspicious inconsistencies were detected in the checked areas.
+MRI,210.jpg,Real,Cannot Analyze,N/A,19.5,2,Too little of the image could be checked.
+MRI,441.jpg,Real,Possibly Fake,No,32.0,2,Suspicious inconsistencies were detected.
+MRI,467.jpg,Real,No Suspicious Signs Found,Yes,59.0,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,285.jpg,Real,No Suspicious Signs Found,Yes,42.2,0,No suspicious inconsistencies were detected in the checked areas.
+MRI,290.jpg,Real,Cannot Analyze,N/A,19.9,2,Too little of the image could be checked.
+MRI,405.jpg,Real,Possibly Fake,No,36.3,6,Suspicious inconsistencies were detected.
+MRI,179.jpg,Real,No Suspicious Signs Found,Yes,32.4,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,268.jpg,Real,No Suspicious Signs Found,Yes,26.6,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,351.jpg,Real,Cannot Analyze,N/A,23.0,0,Too little of the image could be checked.
+MRI,422.jpg,Real,Cannot Analyze,N/A,20.2,3,Too little of the image could be checked.
+MRI,457.jpg,Real,Cannot Analyze,N/A,11.3,1,Too little of the image could be checked.
+MRI,41.jpg,Real,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,439.jpg,Real,Possibly Fake,No,40.2,3,Suspicious inconsistencies were detected.
+MRI,271.jpg,Real,Possibly Fake,No,35.2,2,Suspicious inconsistencies were detected.
+MRI,139.jpg,Real,Possibly Fake,No,36.5,4,Suspicious inconsistencies were detected.
+MRI,300.jpg,Real,Possibly Fake,No,66.8,15,Suspicious inconsistencies were detected.
+MRI,404.jpg,Real,Cannot Analyze,N/A,6.7,2,Too little of the image could be checked.
+MRI,333.jpg,Real,Possibly Fake,No,33.2,4,Suspicious inconsistencies were detected.
+MRI,149.jpg,Real,Cannot Analyze,N/A,8.1,0,Too little of the image could be checked.
+MRI,458.jpg,Real,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,174.jpg,Real,No Suspicious Signs Found,Yes,29.7,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,339.jpg,Real,Possibly Fake,No,46.1,3,Suspicious inconsistencies were detected.
+MRI,487.jpg,Real,Possibly Fake,No,28.9,10,Suspicious inconsistencies were detected.
+MRI,27.jpg,Real,Cannot Analyze,N/A,20.7,1,Too little of the image could be checked.
+MRI,324.jpg,Real,Possibly Fake,No,27.3,11,Suspicious inconsistencies were detected.
+MRI,437.jpg,Real,Cannot Analyze,N/A,23.8,1,Too little of the image could be checked.
+MRI,112.jpg,Real,Possibly Fake,No,29.3,3,Suspicious inconsistencies were detected.
+MRI,315.jpg,Real,No Suspicious Signs Found,Yes,25.4,0,No suspicious inconsistencies were detected in the checked areas.
+MRI,119.jpg,Real,Cannot Analyze,N/A,8.2,0,Too little of the image could be checked.
+MRI,240.jpg,Real,Possibly Fake,No,28.1,2,Suspicious inconsistencies were detected.
+MRI,423.jpg,Real,Possibly Fake,No,37.1,6,Suspicious inconsistencies were detected.
+MRI,490.jpg,Real,Possibly Fake,No,28.1,2,Suspicious inconsistencies were detected.
+MRI,382.jpg,Real,No Suspicious Signs Found,Yes,37.9,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,372.jpg,Real,No Suspicious Signs Found,Yes,32.8,0,No suspicious inconsistencies were detected in the checked areas.
+MRI,366.jpg,Real,No Suspicious Signs Found,Yes,25.0,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,398.jpg,Real,No Suspicious Signs Found,Yes,38.6,0,No suspicious inconsistencies were detected in the checked areas.
+MRI,178.jpg,Real,No Suspicious Signs Found,Yes,25.8,1,No suspicious inconsistencies were detected in the checked areas.
+MRI,177.jpg,Real,No Suspicious Signs Found,Yes,36.1,0,No suspicious inconsistencies were detected in the checked areas.
+MRI,330.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,203.jpg,AI-Generated,Cannot Analyze,N/A,2.6,1,Too little of the image could be checked.
+MRI,104.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,454.jpg,AI-Generated,Cannot Analyze,N/A,15.6,0,Too little of the image could be checked.
+MRI,191.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,348.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,73.jpg,AI-Generated,Cannot Analyze,N/A,10.4,0,Too little of the image could be checked.
+MRI,496.jpg,AI-Generated,Cannot Analyze,N/A,2.6,0,Too little of the image could be checked.
+MRI,351.jpg,AI-Generated,Cannot Analyze,N/A,5.2,0,Too little of the image could be checked.
+MRI,205.jpg,AI-Generated,Cannot Analyze,N/A,2.6,0,Too little of the image could be checked.
+MRI,286.jpg,AI-Generated,Cannot Analyze,N/A,2.6,0,Too little of the image could be checked.
+MRI,336.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,258.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,88.jpg,AI-Generated,Cannot Analyze,N/A,2.6,0,Too little of the image could be checked.
+MRI,49.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,365.jpg,AI-Generated,Cannot Analyze,N/A,13.0,2,Too little of the image could be checked.
+MRI,261.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,310.jpg,AI-Generated,Cannot Analyze,N/A,2.6,0,Too little of the image could be checked.
+MRI,68.jpg,AI-Generated,Cannot Analyze,N/A,2.6,0,Too little of the image could be checked.
+MRI,222.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,402.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,38.jpg,AI-Generated,Cannot Analyze,N/A,5.2,0,Too little of the image could be checked.
+MRI,90.jpg,AI-Generated,Cannot Analyze,N/A,2.6,0,Too little of the image could be checked.
+MRI,435.jpg,AI-Generated,Cannot Analyze,N/A,2.6,0,Too little of the image could be checked.
+MRI,100.jpg,AI-Generated,Cannot Analyze,N/A,5.2,0,Too little of the image could be checked.
+MRI,276.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,460.jpg,AI-Generated,Cannot Analyze,N/A,5.2,0,Too little of the image could be checked.
+MRI,494.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,478.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,89.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,57.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,81.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,440.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,335.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,472.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,159.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,338.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,458.jpg,AI-Generated,Cannot Analyze,N/A,5.2,0,Too little of the image could be checked.
+MRI,358.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,194.jpg,AI-Generated,Cannot Analyze,N/A,23.5,2,Too little of the image could be checked.
+MRI,296.jpg,AI-Generated,Cannot Analyze,N/A,5.2,0,Too little of the image could be checked.
+MRI,87.jpg,AI-Generated,Cannot Analyze,N/A,5.2,1,Too little of the image could be checked.
+MRI,124.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,320.jpg,AI-Generated,Cannot Analyze,N/A,2.6,0,Too little of the image could be checked.
+MRI,50.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,267.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,361.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,354.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,82.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+MRI,331.jpg,AI-Generated,Cannot Analyze,N/A,0.0,0,Too little of the image could be checked.
+X-ray,29.jpeg,Real,No Suspicious Signs Found,Yes,65.9,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,322.jpeg,Real,Possibly Fake,No,68.8,6,Suspicious inconsistencies were detected.
+X-ray,474.jpeg,Real,No Suspicious Signs Found,Yes,73.1,1,No suspicious inconsistencies were detected in the checked areas.
+X-ray,263.jpeg,Real,Possibly Fake,No,80.9,9,Suspicious inconsistencies were detected.
+X-ray,290.jpeg,Real,Possibly Fake,No,63.5,8,Suspicious inconsistencies were detected.
+X-ray,259.jpeg,Real,No Suspicious Signs Found,Yes,62.9,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,1.jpeg,Real,Possibly Fake,No,80.0,29,Suspicious inconsistencies were detected.
+X-ray,347.jpeg,Real,Possibly Fake,No,73.9,4,Suspicious inconsistencies were detected.
+X-ray,348.jpeg,Real,Possibly Fake,No,75.3,7,Suspicious inconsistencies were detected.
+X-ray,387.jpeg,Real,Possibly Fake,No,74.7,13,Suspicious inconsistencies were detected.
+X-ray,461.jpeg,Real,Possibly Fake,No,84.7,12,Suspicious inconsistencies were detected.
+X-ray,381.jpeg,Real,Possibly Fake,No,75.1,4,Suspicious inconsistencies were detected.
+X-ray,251.jpeg,Real,No Suspicious Signs Found,Yes,71.4,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,31.jpeg,Real,No Suspicious Signs Found,Yes,70.5,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,376.jpeg,Real,Possibly Fake,No,80.7,17,Suspicious inconsistencies were detected.
+X-ray,111.jpeg,Real,No Suspicious Signs Found,Yes,61.0,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,47.jpeg,Real,Possibly Fake,No,80.6,20,Suspicious inconsistencies were detected.
+X-ray,204.jpeg,Real,Possibly Fake,No,75.0,13,Suspicious inconsistencies were detected.
+X-ray,392.jpeg,Real,Possibly Fake,No,86.9,21,Suspicious inconsistencies were detected.
+X-ray,180.jpeg,Real,Possibly Fake,No,81.0,13,Suspicious inconsistencies were detected.
+X-ray,352.jpeg,Real,Possibly Fake,No,79.6,21,Suspicious inconsistencies were detected.
+X-ray,369.jpeg,Real,No Suspicious Signs Found,Yes,71.7,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,182.jpeg,Real,Possibly Fake,No,73.4,2,Suspicious inconsistencies were detected.
+X-ray,496.jpeg,Real,Possibly Fake,No,69.0,14,Suspicious inconsistencies were detected.
+X-ray,140.jpeg,Real,No Suspicious Signs Found,Yes,67.2,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,467.jpeg,Real,Possibly Fake,No,77.5,11,Suspicious inconsistencies were detected.
+X-ray,353.jpeg,Real,No Suspicious Signs Found,Yes,59.3,1,No suspicious inconsistencies were detected in the checked areas.
+X-ray,491.jpeg,Real,No Suspicious Signs Found,Yes,60.7,1,No suspicious inconsistencies were detected in the checked areas.
+X-ray,476.jpeg,Real,No Suspicious Signs Found,Yes,63.1,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,78.jpeg,Real,No Suspicious Signs Found,Yes,70.1,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,216.jpeg,Real,Possibly Fake,No,84.6,32,Suspicious inconsistencies were detected.
+X-ray,113.jpeg,Real,Possibly Fake,No,74.8,12,Suspicious inconsistencies were detected.
+X-ray,487.jpeg,Real,Possibly Fake,No,82.7,15,Suspicious inconsistencies were detected.
+X-ray,84.jpeg,Real,Possibly Fake,No,64.1,2,Suspicious inconsistencies were detected.
+X-ray,409.jpeg,Real,No Suspicious Signs Found,Yes,64.8,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,131.jpeg,Real,No Suspicious Signs Found,Yes,65.8,1,No suspicious inconsistencies were detected in the checked areas.
+X-ray,137.jpeg,Real,Possibly Fake,No,68.8,16,Suspicious inconsistencies were detected.
+X-ray,5.jpeg,Real,Possibly Fake,No,82.6,32,Suspicious inconsistencies were detected.
+X-ray,106.jpeg,Real,Possibly Fake,No,78.6,22,Suspicious inconsistencies were detected.
+X-ray,307.jpeg,Real,Possibly Fake,No,68.1,8,Suspicious inconsistencies were detected.
+X-ray,105.jpeg,Real,No Suspicious Signs Found,Yes,85.9,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,447.jpeg,Real,Possibly Fake,No,67.4,3,Suspicious inconsistencies were detected.
+X-ray,228.jpeg,Real,No Suspicious Signs Found,Yes,70.5,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,213.jpeg,Real,Possibly Fake,No,66.8,4,Suspicious inconsistencies were detected.
+X-ray,222.jpeg,Real,Possibly Fake,No,67.9,8,Suspicious inconsistencies were detected.
+X-ray,15.jpeg,Real,Possibly Fake,No,65.3,9,Suspicious inconsistencies were detected.
+X-ray,184.jpeg,Real,Possibly Fake,No,70.9,8,Suspicious inconsistencies were detected.
+X-ray,258.jpeg,Real,Possibly Fake,No,69.5,17,Suspicious inconsistencies were detected.
+X-ray,232.jpeg,Real,Possibly Fake,No,80.0,17,Suspicious inconsistencies were detected.
+X-ray,130.jpeg,Real,No Suspicious Signs Found,Yes,69.3,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,176.png,AI-Generated,Possibly Fake,Yes,50.8,9,Suspicious inconsistencies were detected.
+X-ray,172.png,AI-Generated,Possibly Fake,Yes,79.3,6,Suspicious inconsistencies were detected.
+X-ray,216.png,AI-Generated,No Suspicious Signs Found,No,80.4,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,342.png,AI-Generated,Possibly Fake,Yes,94.9,9,Suspicious inconsistencies were detected.
+X-ray,88.png,AI-Generated,Possibly Fake,Yes,82.5,5,Suspicious inconsistencies were detected.
+X-ray,177.png,AI-Generated,Possibly Fake,Yes,79.9,19,Suspicious inconsistencies were detected.
+X-ray,401.png,AI-Generated,Possibly Fake,Yes,76.9,7,Suspicious inconsistencies were detected.
+X-ray,224.png,AI-Generated,No Suspicious Signs Found,No,68.3,1,No suspicious inconsistencies were detected in the checked areas.
+X-ray,398.png,AI-Generated,Possibly Fake,Yes,86.9,7,Suspicious inconsistencies were detected.
+X-ray,427.png,AI-Generated,Possibly Fake,Yes,67.4,4,Suspicious inconsistencies were detected.
+X-ray,234.png,AI-Generated,Possibly Fake,Yes,73.4,9,Suspicious inconsistencies were detected.
+X-ray,308.png,AI-Generated,Possibly Fake,Yes,88.0,7,Suspicious inconsistencies were detected.
+X-ray,422.png,AI-Generated,Possibly Fake,Yes,71.1,15,Suspicious inconsistencies were detected.
+X-ray,247.png,AI-Generated,Possibly Fake,Yes,68.0,11,Suspicious inconsistencies were detected.
+X-ray,328.png,AI-Generated,No Suspicious Signs Found,No,72.3,1,No suspicious inconsistencies were detected in the checked areas.
+X-ray,317.png,AI-Generated,Possibly Fake,Yes,81.6,2,Suspicious inconsistencies were detected.
+X-ray,151.png,AI-Generated,Possibly Fake,Yes,77.1,3,Suspicious inconsistencies were detected.
+X-ray,11.png,AI-Generated,Possibly Fake,Yes,76.4,12,Suspicious inconsistencies were detected.
+X-ray,242.png,AI-Generated,Possibly Fake,Yes,72.3,3,Suspicious inconsistencies were detected.
+X-ray,277.png,AI-Generated,Possibly Fake,Yes,93.0,4,Suspicious inconsistencies were detected.
+X-ray,257.png,AI-Generated,Possibly Fake,Yes,62.7,4,Suspicious inconsistencies were detected.
+X-ray,293.png,AI-Generated,Possibly Fake,Yes,90.1,6,Suspicious inconsistencies were detected.
+X-ray,466.png,AI-Generated,Possibly Fake,Yes,76.6,17,Suspicious inconsistencies were detected.
+X-ray,186.png,AI-Generated,Possibly Fake,Yes,86.3,8,Suspicious inconsistencies were detected.
+X-ray,218.png,AI-Generated,No Suspicious Signs Found,No,83.4,1,No suspicious inconsistencies were detected in the checked areas.
+X-ray,149.png,AI-Generated,Possibly Fake,Yes,65.9,14,Suspicious inconsistencies were detected.
+X-ray,215.png,AI-Generated,No Suspicious Signs Found,No,64.4,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,63.png,AI-Generated,Possibly Fake,Yes,85.1,2,Suspicious inconsistencies were detected.
+X-ray,435.png,AI-Generated,Possibly Fake,Yes,86.2,6,Suspicious inconsistencies were detected.
+X-ray,334.png,AI-Generated,No Suspicious Signs Found,No,60.7,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,196.png,AI-Generated,Possibly Fake,Yes,87.5,13,Suspicious inconsistencies were detected.
+X-ray,94.png,AI-Generated,Possibly Fake,Yes,78.4,10,Suspicious inconsistencies were detected.
+X-ray,379.png,AI-Generated,Possibly Fake,Yes,64.6,6,Suspicious inconsistencies were detected.
+X-ray,299.png,AI-Generated,No Suspicious Signs Found,No,74.2,1,No suspicious inconsistencies were detected in the checked areas.
+X-ray,476.png,AI-Generated,Possibly Fake,Yes,80.2,2,Suspicious inconsistencies were detected.
+X-ray,99.png,AI-Generated,No Suspicious Signs Found,No,86.1,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,108.png,AI-Generated,Possibly Fake,Yes,83.0,11,Suspicious inconsistencies were detected.
+X-ray,202.png,AI-Generated,Possibly Fake,Yes,91.7,5,Suspicious inconsistencies were detected.
+X-ray,107.png,AI-Generated,No Suspicious Signs Found,No,77.0,1,No suspicious inconsistencies were detected in the checked areas.
+X-ray,282.png,AI-Generated,No Suspicious Signs Found,No,73.3,0,No suspicious inconsistencies were detected in the checked areas.
+X-ray,166.png,AI-Generated,Possibly Fake,Yes,84.8,9,Suspicious inconsistencies were detected.
+X-ray,115.png,AI-Generated,Possibly Fake,Yes,72.5,13,Suspicious inconsistencies were detected.
+X-ray,430.png,AI-Generated,Possibly Fake,Yes,67.0,3,Suspicious inconsistencies were detected.
+X-ray,91.png,AI-Generated,Possibly Fake,Yes,87.6,7,Suspicious inconsistencies were detected.
+X-ray,173.png,AI-Generated,Possibly Fake,Yes,76.5,9,Suspicious inconsistencies were detected.
+X-ray,304.png,AI-Generated,Possibly Fake,Yes,81.7,3,Suspicious inconsistencies were detected.
+X-ray,423.png,AI-Generated,Possibly Fake,Yes,89.0,14,Suspicious inconsistencies were detected.
+X-ray,332.png,AI-Generated,Possibly Fake,Yes,75.7,11,Suspicious inconsistencies were detected.
+X-ray,411.png,AI-Generated,Possibly Fake,Yes,77.6,14,Suspicious inconsistencies were detected.
+X-ray,296.png,AI-Generated,Possibly Fake,Yes,75.7,14,Suspicious inconsistencies were detected.

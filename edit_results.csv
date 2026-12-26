@@ -1,0 +1,121 @@
+﻿scan_type,file,edit,label_before,label_after,new_suspicious_blocks_in_edit,edit_found,edited_file
+CT Scan,160.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_160_noise.png
+CT Scan,160.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,1,Yes,CT Scan_160_blur.png
+CT Scan,361.jpg,noise,No Suspicious Signs Found,Possibly Fake,2,Yes,CT Scan_361_noise.png
+CT Scan,361.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_361_blur.png
+CT Scan,49.jpg,noise,No Suspicious Signs Found,Possibly Fake,1,Yes,CT Scan_49_noise.png
+CT Scan,49.jpg,blur,No Suspicious Signs Found,Possibly Fake,2,Yes,CT Scan_49_blur.png
+CT Scan,469.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_469_noise.png
+CT Scan,469.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_469_blur.png
+CT Scan,451.jpg,noise,Cannot Analyze,Cannot Analyze,1,Yes,CT Scan_451_noise.png
+CT Scan,451.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,CT Scan_451_blur.png
+CT Scan,128.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_128_noise.png
+CT Scan,128.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_128_blur.png
+CT Scan,216.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,1,Yes,CT Scan_216_noise.png
+CT Scan,216.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,1,Yes,CT Scan_216_blur.png
+CT Scan,153.jpg,noise,Cannot Analyze,Cannot Analyze,0,No,CT Scan_153_noise.png
+CT Scan,153.jpg,blur,Cannot Analyze,Cannot Analyze,1,Yes,CT Scan_153_blur.png
+CT Scan,327.jpg,noise,Cannot Analyze,Cannot Analyze,1,Yes,CT Scan_327_noise.png
+CT Scan,327.jpg,blur,Cannot Analyze,Cannot Analyze,1,Yes,CT Scan_327_blur.png
+CT Scan,45.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_45_noise.png
+CT Scan,45.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_45_blur.png
+CT Scan,306.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_306_noise.png
+CT Scan,306.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_306_blur.png
+CT Scan,316.jpg,noise,No Suspicious Signs Found,Possibly Fake,1,Yes,CT Scan_316_noise.png
+CT Scan,316.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_316_blur.png
+CT Scan,4.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_4_noise.png
+CT Scan,4.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,1,Yes,CT Scan_4_blur.png
+CT Scan,274.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_274_noise.png
+CT Scan,274.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_274_blur.png
+CT Scan,462.jpg,noise,No Suspicious Signs Found,Possibly Fake,2,Yes,CT Scan_462_noise.png
+CT Scan,462.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,1,Yes,CT Scan_462_blur.png
+CT Scan,196.jpg,noise,Cannot Analyze,Cannot Analyze,0,No,CT Scan_196_noise.png
+CT Scan,196.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,CT Scan_196_blur.png
+CT Scan,142.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_142_noise.png
+CT Scan,142.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,1,Yes,CT Scan_142_blur.png
+CT Scan,323.jpg,noise,Cannot Analyze,Cannot Analyze,0,No,CT Scan_323_noise.png
+CT Scan,323.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,CT Scan_323_blur.png
+CT Scan,111.jpg,noise,No Suspicious Signs Found,Possibly Fake,1,Yes,CT Scan_111_noise.png
+CT Scan,111.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,CT Scan_111_blur.png
+CT Scan,60.jpg,noise,No Suspicious Signs Found,No Suspicious Signs Found,1,Yes,CT Scan_60_noise.png
+CT Scan,60.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,1,Yes,CT Scan_60_blur.png
+MRI,351.jpg,noise,Cannot Analyze,Cannot Analyze,1,Yes,MRI_351_noise.png
+MRI,351.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,MRI_351_blur.png
+MRI,55.jpg,noise,Possibly Fake,Possibly Fake,2,Yes,MRI_55_noise.png
+MRI,55.jpg,blur,Possibly Fake,Possibly Fake,0,No,MRI_55_blur.png
+MRI,422.jpg,noise,Cannot Analyze,Cannot Analyze,0,No,MRI_422_noise.png
+MRI,422.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,MRI_422_blur.png
+MRI,457.jpg,noise,Cannot Analyze,Cannot Analyze,2,Yes,MRI_457_noise.png
+MRI,457.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,MRI_457_blur.png
+MRI,41.jpg,noise,Cannot Analyze,Cannot Analyze,0,No,MRI_41_noise.png
+MRI,41.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,MRI_41_blur.png
+MRI,439.jpg,noise,Possibly Fake,Possibly Fake,0,No,MRI_439_noise.png
+MRI,439.jpg,blur,Possibly Fake,Possibly Fake,0,No,MRI_439_blur.png
+MRI,271.jpg,noise,Possibly Fake,Possibly Fake,3,Yes,MRI_271_noise.png
+MRI,271.jpg,blur,Possibly Fake,Possibly Fake,0,No,MRI_271_blur.png
+MRI,139.jpg,noise,Possibly Fake,Possibly Fake,0,No,MRI_139_noise.png
+MRI,139.jpg,blur,Possibly Fake,Possibly Fake,0,No,MRI_139_blur.png
+MRI,300.jpg,noise,Possibly Fake,Possibly Fake,0,No,MRI_300_noise.png
+MRI,300.jpg,blur,Possibly Fake,Possibly Fake,0,No,MRI_300_blur.png
+MRI,404.jpg,noise,Cannot Analyze,Cannot Analyze,0,No,MRI_404_noise.png
+MRI,404.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,MRI_404_blur.png
+MRI,333.jpg,noise,Possibly Fake,Possibly Fake,3,Yes,MRI_333_noise.png
+MRI,333.jpg,blur,Possibly Fake,Possibly Fake,0,No,MRI_333_blur.png
+MRI,149.jpg,noise,Cannot Analyze,Cannot Analyze,1,Yes,MRI_149_noise.png
+MRI,149.jpg,blur,Cannot Analyze,Cannot Analyze,1,Yes,MRI_149_blur.png
+MRI,458.jpg,noise,Cannot Analyze,Cannot Analyze,0,No,MRI_458_noise.png
+MRI,458.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,MRI_458_blur.png
+MRI,174.jpg,noise,No Suspicious Signs Found,Possibly Fake,4,Yes,MRI_174_noise.png
+MRI,174.jpg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,MRI_174_blur.png
+MRI,339.jpg,noise,Possibly Fake,Possibly Fake,4,Yes,MRI_339_noise.png
+MRI,339.jpg,blur,Possibly Fake,Possibly Fake,0,No,MRI_339_blur.png
+MRI,487.jpg,noise,Possibly Fake,Possibly Fake,2,Yes,MRI_487_noise.png
+MRI,487.jpg,blur,Possibly Fake,Possibly Fake,0,No,MRI_487_blur.png
+MRI,280.jpg,noise,Possibly Fake,Possibly Fake,1,Yes,MRI_280_noise.png
+MRI,280.jpg,blur,Possibly Fake,Possibly Fake,0,No,MRI_280_blur.png
+MRI,27.jpg,noise,Cannot Analyze,Cannot Analyze,0,No,MRI_27_noise.png
+MRI,27.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,MRI_27_blur.png
+MRI,324.jpg,noise,Possibly Fake,Possibly Fake,2,Yes,MRI_324_noise.png
+MRI,324.jpg,blur,Possibly Fake,Possibly Fake,1,Yes,MRI_324_blur.png
+MRI,437.jpg,noise,Cannot Analyze,Cannot Analyze,1,Yes,MRI_437_noise.png
+MRI,437.jpg,blur,Cannot Analyze,Cannot Analyze,0,No,MRI_437_blur.png
+X-ray,467.jpeg,noise,Possibly Fake,Possibly Fake,7,Yes,X-ray_467_noise.png
+X-ray,467.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_467_blur.png
+X-ray,387.jpeg,noise,Possibly Fake,Possibly Fake,2,Yes,X-ray_387_noise.png
+X-ray,387.jpeg,blur,Possibly Fake,Possibly Fake,1,Yes,X-ray_387_blur.png
+X-ray,184.jpeg,noise,Possibly Fake,Possibly Fake,5,Yes,X-ray_184_noise.png
+X-ray,184.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_184_blur.png
+X-ray,258.jpeg,noise,Possibly Fake,Possibly Fake,4,Yes,X-ray_258_noise.png
+X-ray,258.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_258_blur.png
+X-ray,232.jpeg,noise,Possibly Fake,Possibly Fake,5,Yes,X-ray_232_noise.png
+X-ray,232.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_232_blur.png
+X-ray,130.jpeg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,X-ray_130_noise.png
+X-ray,130.jpeg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,X-ray_130_blur.png
+X-ray,176.jpeg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,X-ray_176_noise.png
+X-ray,176.jpeg,blur,No Suspicious Signs Found,Possibly Fake,2,Yes,X-ray_176_blur.png
+X-ray,172.jpeg,noise,Possibly Fake,Possibly Fake,4,Yes,X-ray_172_noise.png
+X-ray,172.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_172_blur.png
+X-ray,216.jpeg,noise,Possibly Fake,Possibly Fake,0,No,X-ray_216_noise.png
+X-ray,216.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_216_blur.png
+X-ray,342.jpeg,noise,Possibly Fake,Possibly Fake,2,Yes,X-ray_342_noise.png
+X-ray,342.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_342_blur.png
+X-ray,88.jpeg,noise,No Suspicious Signs Found,Possibly Fake,3,Yes,X-ray_88_noise.png
+X-ray,88.jpeg,blur,No Suspicious Signs Found,Possibly Fake,1,Yes,X-ray_88_blur.png
+X-ray,177.jpeg,noise,No Suspicious Signs Found,Possibly Fake,4,Yes,X-ray_177_noise.png
+X-ray,177.jpeg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,X-ray_177_blur.png
+X-ray,401.jpeg,noise,No Suspicious Signs Found,Possibly Fake,3,Yes,X-ray_401_noise.png
+X-ray,401.jpeg,blur,No Suspicious Signs Found,No Suspicious Signs Found,1,Yes,X-ray_401_blur.png
+X-ray,224.jpeg,noise,Possibly Fake,Possibly Fake,6,Yes,X-ray_224_noise.png
+X-ray,224.jpeg,blur,Possibly Fake,Possibly Fake,1,Yes,X-ray_224_blur.png
+X-ray,398.jpeg,noise,Possibly Fake,Possibly Fake,0,No,X-ray_398_noise.png
+X-ray,398.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_398_blur.png
+X-ray,427.jpeg,noise,Possibly Fake,Possibly Fake,4,Yes,X-ray_427_noise.png
+X-ray,427.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_427_blur.png
+X-ray,234.jpeg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,X-ray_234_noise.png
+X-ray,234.jpeg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,X-ray_234_blur.png
+X-ray,308.jpeg,noise,Possibly Fake,Possibly Fake,4,Yes,X-ray_308_noise.png
+X-ray,308.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_308_blur.png
+X-ray,422.jpeg,noise,Possibly Fake,Possibly Fake,3,Yes,X-ray_422_noise.png
+X-ray,422.jpeg,blur,Possibly Fake,Possibly Fake,0,No,X-ray_422_blur.png
+X-ray,247.jpeg,noise,No Suspicious Signs Found,No Suspicious Signs Found,0,No,X-ray_247_noise.png
+X-ray,247.jpeg,blur,No Suspicious Signs Found,No Suspicious Signs Found,0,No,X-ray_247_blur.png
